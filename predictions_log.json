@@ -39946,7 +39946,9 @@
     "cornersProb": 0.5497,
     "cardsLine": 8.5,
     "cardsPick": "under",
-    "cardsProb": 0.519
+    "cardsProb": 0.519,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552235,
@@ -39967,7 +39969,9 @@
     "cornersProb": 0.5697,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5898
+    "cardsProb": 0.5898,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557480,
@@ -39988,7 +39992,9 @@
     "cornersProb": 0.52,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5635
+    "cardsProb": 0.5635,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1561454,
@@ -40009,7 +40015,9 @@
     "cornersProb": 0.5466,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5512
+    "cardsProb": 0.5512,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1604072,
@@ -40030,7 +40038,9 @@
     "cornersProb": null,
     "cardsLine": null,
     "cardsPick": null,
-    "cardsProb": null
+    "cardsProb": null,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552241,
@@ -40051,7 +40061,9 @@
     "cornersProb": 0.5206,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552237,
@@ -40072,7 +40084,9 @@
     "cornersProb": 0.563,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552829,
@@ -40093,7 +40107,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557481,
@@ -40114,7 +40130,9 @@
     "cornersProb": 0.519,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5002
+    "cardsProb": 0.5002,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557478,
@@ -40135,7 +40153,9 @@
     "cornersProb": 0.5207,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5862
+    "cardsProb": 0.5862,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557479,
@@ -40156,7 +40176,9 @@
     "cornersProb": 0.5618,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5513
+    "cardsProb": 0.5513,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557486,
@@ -40177,7 +40199,9 @@
     "cornersProb": 0.5269,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.587
+    "cardsProb": 0.587,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1575233,
@@ -40198,7 +40222,9 @@
     "cornersProb": 0.5206,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5474
+    "cardsProb": 0.5474,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1561455,
@@ -40219,7 +40245,9 @@
     "cornersProb": 0.5602,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5996
+    "cardsProb": 0.5996,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1604073,
@@ -40240,7 +40268,9 @@
     "cornersProb": null,
     "cardsLine": null,
     "cardsPick": null,
-    "cardsProb": null
+    "cardsProb": null,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552242,
@@ -40261,7 +40291,9 @@
     "cornersProb": 0.5602,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.6037
+    "cardsProb": 0.6037,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570472,
@@ -40282,7 +40314,9 @@
     "cornersProb": 0.541,
     "cardsLine": 6.5,
     "cardsPick": "under",
-    "cardsProb": 0.5471
+    "cardsProb": 0.5471,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570469,
@@ -40303,7 +40337,9 @@
     "cornersProb": 0.5322,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.5152
+    "cardsProb": 0.5152,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570464,
@@ -40324,7 +40360,9 @@
     "cornersProb": 0.5316,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5898
+    "cardsProb": 0.5898,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570468,
@@ -40345,7 +40383,9 @@
     "cornersProb": 0.532,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5507
+    "cardsProb": 0.5507,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570467,
@@ -40366,7 +40406,9 @@
     "cornersProb": 0.5233,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.543
+    "cardsProb": 0.543,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570470,
@@ -40387,7 +40429,9 @@
     "cornersProb": 0.5168,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.5152
+    "cardsProb": 0.5152,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570463,
@@ -40408,7 +40452,9 @@
     "cornersProb": 0.5197,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5635
+    "cardsProb": 0.5635,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570465,
@@ -40429,7 +40475,9 @@
     "cornersProb": 0.5305,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6035
+    "cardsProb": 0.6035,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570471,
@@ -40450,7 +40498,9 @@
     "cornersProb": 0.5145,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5427
+    "cardsProb": 0.5427,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1570466,
@@ -40471,7 +40521,9 @@
     "cornersProb": 0.5782,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5548
+    "cardsProb": 0.5548,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552836,
@@ -40492,7 +40544,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5183
+    "cardsProb": 0.5183,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1557477,
@@ -40513,7 +40567,9 @@
     "cornersProb": 0.5209,
     "cardsLine": 3.5,
     "cardsPick": "over",
-    "cardsProb": 0.5265
+    "cardsProb": 0.5265,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1575232,
@@ -40534,7 +40590,9 @@
     "cornersProb": 0.5269,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.51
+    "cardsProb": 0.51,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1561456,
@@ -40555,7 +40613,9 @@
     "cornersProb": 0.5247,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5635
+    "cardsProb": 0.5635,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550213,
@@ -40576,7 +40636,9 @@
     "cornersProb": 0.5466,
     "cardsLine": 3.5,
     "cardsPick": "over",
-    "cardsProb": 0.5162
+    "cardsProb": 0.5162,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550208,
@@ -40597,7 +40659,9 @@
     "cornersProb": 0.5806,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550215,
@@ -40618,7 +40682,9 @@
     "cornersProb": 0.583,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550207,
@@ -40639,7 +40705,9 @@
     "cornersProb": 0.5611,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5321
+    "cardsProb": 0.5321,
+    "dailyPickResult": false,
+    "dailyPickGoals": true
   },
   {
     "id": 1550214,
@@ -40660,7 +40728,9 @@
     "cornersProb": 0.5218,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.5152
+    "cardsProb": 0.5152,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550211,
@@ -40681,7 +40751,9 @@
     "cornersProb": 0.5079,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5418
+    "cardsProb": 0.5418,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550210,
@@ -40702,7 +40774,9 @@
     "cornersProb": 0.5418,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5321
+    "cardsProb": 0.5321,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550216,
@@ -40723,7 +40797,9 @@
     "cornersProb": 0.5744,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5608
+    "cardsProb": 0.5608,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550212,
@@ -40744,7 +40820,9 @@
     "cornersProb": 0.5198,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1550209,
@@ -40765,7 +40843,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 3.5,
     "cardsPick": "over",
-    "cardsProb": 0.5162
+    "cardsProb": 0.5162,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1575550,
@@ -40786,7 +40866,9 @@
     "cornersProb": 0.5615,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.5134
+    "cardsProb": 0.5134,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1575230,
@@ -40807,7 +40889,9 @@
     "cornersProb": 0.5174,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5635
+    "cardsProb": 0.5635,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552239,
@@ -40828,7 +40912,9 @@
     "cornersProb": 0.5176,
     "cardsLine": 2.5,
     "cardsPick": "over",
-    "cardsProb": 0.5655
+    "cardsProb": 0.5655,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1552833,
@@ -40849,7 +40935,9 @@
     "cornersProb": 0.5012,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6132
+    "cardsProb": 0.6132,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1575549,
@@ -40870,7 +40958,9 @@
     "cornersProb": 0.558,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.5914
+    "cardsProb": 0.5914,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492476,
@@ -40891,7 +40981,9 @@
     "cornersProb": 0.5174,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5862
+    "cardsProb": 0.5862,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492471,
@@ -40912,7 +41004,9 @@
     "cornersProb": 0.576,
     "cardsLine": 3.5,
     "cardsPick": "over",
-    "cardsProb": 0.5204
+    "cardsProb": 0.5204,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492475,
@@ -40933,7 +41027,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5512
+    "cardsProb": 0.5512,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492478,
@@ -40954,7 +41050,9 @@
     "cornersProb": 0.5009,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.5217
+    "cardsProb": 0.5217,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492473,
@@ -40975,7 +41073,9 @@
     "cornersProb": 0.5181,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.5134
+    "cardsProb": 0.5134,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492472,
@@ -40996,7 +41096,9 @@
     "cornersProb": 0.5218,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5237
+    "cardsProb": 0.5237,
+    "dailyPickResult": true,
+    "dailyPickGoals": false
   },
   {
     "id": 1492479,
@@ -41017,7 +41119,9 @@
     "cornersProb": 0.544,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5879
+    "cardsProb": 0.5879,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492474,
@@ -41038,7 +41142,9 @@
     "cornersProb": 0.573,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5474
+    "cardsProb": 0.5474,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492470,
@@ -41059,7 +41165,9 @@
     "cornersProb": 0.5316,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.6472
+    "cardsProb": 0.6472,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1492477,
@@ -41080,7 +41188,9 @@
     "cornersProb": 0.5181,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5237
+    "cardsProb": 0.5237,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505572,
@@ -41101,7 +41211,9 @@
     "cornersProb": 0.5198,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5
+    "cardsProb": 0.5,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505575,
@@ -41122,7 +41234,9 @@
     "cornersProb": 0.5697,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.6288
+    "cardsProb": 0.6288,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505578,
@@ -41143,7 +41257,9 @@
     "cornersProb": 0.559,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5583
+    "cardsProb": 0.5583,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505571,
@@ -41164,7 +41280,9 @@
     "cornersProb": 0.5303,
     "cardsLine": 6.5,
     "cardsPick": "under",
-    "cardsProb": 0.5662
+    "cardsProb": 0.5662,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505573,
@@ -41185,7 +41303,9 @@
     "cornersProb": 0.5094,
     "cardsLine": 4.5,
     "cardsPick": "over",
-    "cardsProb": 0.5146
+    "cardsProb": 0.5146,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505576,
@@ -41206,7 +41326,9 @@
     "cornersProb": 0.583,
     "cardsLine": 6.5,
     "cardsPick": "under",
-    "cardsProb": 0.579
+    "cardsProb": 0.579,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505577,
@@ -41227,7 +41349,9 @@
     "cornersProb": 0.5925,
     "cardsLine": 3.5,
     "cardsPick": "over",
-    "cardsProb": 0.5468
+    "cardsProb": 0.5468,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1505574,
@@ -41248,7 +41372,9 @@
     "cornersProb": 0.5874,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5646
+    "cardsProb": 0.5646,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639839,
@@ -41269,7 +41395,9 @@
     "cornersProb": 0.5577,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.5134
+    "cardsProb": 0.5134,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639809,
@@ -41290,7 +41418,9 @@
     "cornersProb": 0.5383,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5512
+    "cardsProb": 0.5512,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639840,
@@ -41311,7 +41441,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5627
+    "cardsProb": 0.5627,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639810,
@@ -41332,7 +41464,9 @@
     "cornersProb": 0.51,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5321
+    "cardsProb": 0.5321,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639811,
@@ -41353,7 +41487,9 @@
     "cornersProb": 0.583,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5002
+    "cardsProb": 0.5002,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1639841,
@@ -41374,7 +41510,9 @@
     "cornersProb": 0.583,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5341
+    "cardsProb": 0.5341,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632076,
@@ -41395,7 +41533,9 @@
     "cornersProb": 0.5181,
     "cardsLine": 3.5,
     "cardsPick": "under",
-    "cardsProb": 0.5431
+    "cardsProb": 0.5431,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632077,
@@ -41416,7 +41556,9 @@
     "cornersProb": 0.516,
     "cardsLine": 5.5,
     "cardsPick": "over",
-    "cardsProb": 0.5217
+    "cardsProb": 0.5217,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632079,
@@ -41437,7 +41579,9 @@
     "cornersProb": 0.5047,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5034
+    "cardsProb": 0.5034,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632074,
@@ -41458,7 +41602,9 @@
     "cornersProb": 0.5002,
     "cardsLine": 5.5,
     "cardsPick": "under",
-    "cardsProb": 0.5119
+    "cardsProb": 0.5119,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632078,
@@ -41479,7 +41625,9 @@
     "cornersProb": 0.558,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5132
+    "cardsProb": 0.5132,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1632075,
@@ -41500,7 +41648,9 @@
     "cornersProb": 0.51,
     "cardsLine": 4.5,
     "cardsPick": "under",
-    "cardsProb": 0.5132
+    "cardsProb": 0.5132,
+    "dailyPickResult": false,
+    "dailyPickGoals": false
   },
   {
     "id": 1604074,
